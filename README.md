@@ -28,6 +28,7 @@ A repository where updates of my leetcode solutions are given
 | [3512-minimum-operations-to-make-array-sum-divisible-by-k](https://github.com/PriyankaSankaranarayanan/WomenInTech/tree/main/3512-minimum-operations-to-make-array-sum-divisible-by-k/) | Easy |
 | [3668-restore-finishing-order](https://github.com/PriyankaSankaranarayanan/WomenInTech/tree/main/3668-restore-finishing-order/) | Easy |
 | [3701-compute-alternating-sum](https://github.com/PriyankaSankaranarayanan/WomenInTech/tree/main/3701-compute-alternating-sum/) | Easy |
+| [3731-find-missing-elements](https://github.com/PriyankaSankaranarayanan/WomenInTech/tree/main/3731-find-missing-elements/) | Easy |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/PriyankaSankaranarayanan/WomenInTech/tree/main/3736-minimum-moves-to-equal-array-elements-iii/) | Easy |
 | [3925-concatenate-array-with-reverse](https://github.com/PriyankaSankaranarayanan/WomenInTech/tree/main/3925-concatenate-array-with-reverse/) | Easy |
 ## String
@@ -66,6 +67,7 @@ A repository where updates of my leetcode solutions are given
 | [2367-number-of-arithmetic-triplets](https://github.com/PriyankaSankaranarayanan/WomenInTech/tree/main/2367-number-of-arithmetic-triplets/) | Easy |
 | [3162-find-the-number-of-good-pairs-i](https://github.com/PriyankaSankaranarayanan/WomenInTech/tree/main/3162-find-the-number-of-good-pairs-i/) | Easy |
 | [3668-restore-finishing-order](https://github.com/PriyankaSankaranarayanan/WomenInTech/tree/main/3668-restore-finishing-order/) | Easy |
+| [3731-find-missing-elements](https://github.com/PriyankaSankaranarayanan/WomenInTech/tree/main/3731-find-missing-elements/) | Easy |
 ## Counting
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -85,6 +87,7 @@ A repository where updates of my leetcode solutions are given
 | ------- | ------- |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/PriyankaSankaranarayanan/WomenInTech/tree/main/1365-how-many-numbers-are-smaller-than-the-current-number/) | Easy |
 | [2974-minimum-number-game](https://github.com/PriyankaSankaranarayanan/WomenInTech/tree/main/2974-minimum-number-game/) | Easy |
+| [3731-find-missing-elements](https://github.com/PriyankaSankaranarayanan/WomenInTech/tree/main/3731-find-missing-elements/) | Easy |
 ## Counting Sort
 | Problem Name | Difficulty |
 | ------- | ------- |

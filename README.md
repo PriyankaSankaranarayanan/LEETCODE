@@ -26,6 +26,7 @@ A repository where updates of my leetcode solutions are given
 | [3162-find-the-number-of-good-pairs-i](https://github.com/PriyankaSankaranarayanan/WomenInTech/tree/main/3162-find-the-number-of-good-pairs-i/) | Easy |
 | [3190-find-minimum-operations-to-make-all-elements-divisible-by-three](https://github.com/PriyankaSankaranarayanan/WomenInTech/tree/main/3190-find-minimum-operations-to-make-all-elements-divisible-by-three/) | Easy |
 | [3300-minimum-element-after-replacement-with-digit-sum](https://github.com/PriyankaSankaranarayanan/WomenInTech/tree/main/3300-minimum-element-after-replacement-with-digit-sum/) | Easy |
+| [3467-transform-array-by-parity](https://github.com/PriyankaSankaranarayanan/WomenInTech/tree/main/3467-transform-array-by-parity/) | Easy |
 | [3512-minimum-operations-to-make-array-sum-divisible-by-k](https://github.com/PriyankaSankaranarayanan/WomenInTech/tree/main/3512-minimum-operations-to-make-array-sum-divisible-by-k/) | Easy |
 | [3668-restore-finishing-order](https://github.com/PriyankaSankaranarayanan/WomenInTech/tree/main/3668-restore-finishing-order/) | Easy |
 | [3701-compute-alternating-sum](https://github.com/PriyankaSankaranarayanan/WomenInTech/tree/main/3701-compute-alternating-sum/) | Easy |
@@ -75,6 +76,7 @@ A repository where updates of my leetcode solutions are given
 | ------- | ------- |
 | [1512-number-of-good-pairs](https://github.com/PriyankaSankaranarayanan/WomenInTech/tree/main/1512-number-of-good-pairs/) | Easy |
 | [2006-count-number-of-pairs-with-absolute-difference-k](https://github.com/PriyankaSankaranarayanan/WomenInTech/tree/main/2006-count-number-of-pairs-with-absolute-difference-k/) | Easy |
+| [3467-transform-array-by-parity](https://github.com/PriyankaSankaranarayanan/WomenInTech/tree/main/3467-transform-array-by-parity/) | Easy |
 ## Prefix Sum
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -89,6 +91,7 @@ A repository where updates of my leetcode solutions are given
 | ------- | ------- |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/PriyankaSankaranarayanan/WomenInTech/tree/main/1365-how-many-numbers-are-smaller-than-the-current-number/) | Easy |
 | [2974-minimum-number-game](https://github.com/PriyankaSankaranarayanan/WomenInTech/tree/main/2974-minimum-number-game/) | Easy |
+| [3467-transform-array-by-parity](https://github.com/PriyankaSankaranarayanan/WomenInTech/tree/main/3467-transform-array-by-parity/) | Easy |
 | [3731-find-missing-elements](https://github.com/PriyankaSankaranarayanan/WomenInTech/tree/main/3731-find-missing-elements/) | Easy |
 ## Counting Sort
 | Problem Name | Difficulty |

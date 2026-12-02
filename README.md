@@ -6,6 +6,7 @@ A repository where updates of my leetcode solutions are given
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0014-longest-common-prefix](https://github.com/PriyankaSankaranarayanan/WomenInTech/tree/main/0014-longest-common-prefix/) | Easy |
+| [0066-plus-one](https://github.com/PriyankaSankaranarayanan/WomenInTech/tree/main/0066-plus-one/) | Easy |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/PriyankaSankaranarayanan/WomenInTech/tree/main/1365-how-many-numbers-are-smaller-than-the-current-number/) | Easy |
 | [1470-shuffle-the-array](https://github.com/PriyankaSankaranarayanan/WomenInTech/tree/main/1470-shuffle-the-array/) | Easy |
 | [1480-running-sum-of-1d-array](https://github.com/PriyankaSankaranarayanan/WomenInTech/tree/main/1480-running-sum-of-1d-array/) | Easy |
@@ -43,6 +44,7 @@ A repository where updates of my leetcode solutions are given
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0066-plus-one](https://github.com/PriyankaSankaranarayanan/WomenInTech/tree/main/0066-plus-one/) | Easy |
 | [1512-number-of-good-pairs](https://github.com/PriyankaSankaranarayanan/WomenInTech/tree/main/1512-number-of-good-pairs/) | Easy |
 | [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/PriyankaSankaranarayanan/WomenInTech/tree/main/2535-difference-between-element-sum-and-digit-sum-of-an-array/) | Easy |
 | [3190-find-minimum-operations-to-make-all-elements-divisible-by-three](https://github.com/PriyankaSankaranarayanan/WomenInTech/tree/main/3190-find-minimum-operations-to-make-all-elements-divisible-by-three/) | Easy |

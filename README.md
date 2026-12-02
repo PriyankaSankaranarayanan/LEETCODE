@@ -8,6 +8,7 @@ A repository where updates of my leetcode solutions are given
 | [0014-longest-common-prefix](https://github.com/PriyankaSankaranarayanan/WomenInTech/tree/main/0014-longest-common-prefix/) | Easy |
 | [0066-plus-one](https://github.com/PriyankaSankaranarayanan/WomenInTech/tree/main/0066-plus-one/) | Easy |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/PriyankaSankaranarayanan/WomenInTech/tree/main/1365-how-many-numbers-are-smaller-than-the-current-number/) | Easy |
+| [1464-maximum-product-of-two-elements-in-an-array](https://github.com/PriyankaSankaranarayanan/WomenInTech/tree/main/1464-maximum-product-of-two-elements-in-an-array/) | Easy |
 | [1470-shuffle-the-array](https://github.com/PriyankaSankaranarayanan/WomenInTech/tree/main/1470-shuffle-the-array/) | Easy |
 | [1480-running-sum-of-1d-array](https://github.com/PriyankaSankaranarayanan/WomenInTech/tree/main/1480-running-sum-of-1d-array/) | Easy |
 | [1512-number-of-good-pairs](https://github.com/PriyankaSankaranarayanan/WomenInTech/tree/main/1512-number-of-good-pairs/) | Easy |
@@ -91,6 +92,7 @@ A repository where updates of my leetcode solutions are given
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/PriyankaSankaranarayanan/WomenInTech/tree/main/1365-how-many-numbers-are-smaller-than-the-current-number/) | Easy |
+| [1464-maximum-product-of-two-elements-in-an-array](https://github.com/PriyankaSankaranarayanan/WomenInTech/tree/main/1464-maximum-product-of-two-elements-in-an-array/) | Easy |
 | [2974-minimum-number-game](https://github.com/PriyankaSankaranarayanan/WomenInTech/tree/main/2974-minimum-number-game/) | Easy |
 | [3467-transform-array-by-parity](https://github.com/PriyankaSankaranarayanan/WomenInTech/tree/main/3467-transform-array-by-parity/) | Easy |
 | [3731-find-missing-elements](https://github.com/PriyankaSankaranarayanan/WomenInTech/tree/main/3731-find-missing-elements/) | Easy |
@@ -110,5 +112,6 @@ A repository where updates of my leetcode solutions are given
 ## Heap (Priority Queue)
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1464-maximum-product-of-two-elements-in-an-array](https://github.com/PriyankaSankaranarayanan/WomenInTech/tree/main/1464-maximum-product-of-two-elements-in-an-array/) | Easy |
 | [2974-minimum-number-game](https://github.com/PriyankaSankaranarayanan/WomenInTech/tree/main/2974-minimum-number-game/) | Easy |
 <!---LeetCode Topics End-->

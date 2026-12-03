@@ -27,6 +27,7 @@ A repository where updates of my leetcode solutions are given
 | [3065-minimum-operations-to-exceed-threshold-value-i](https://github.com/PriyankaSankaranarayanan/WomenInTech/tree/main/3065-minimum-operations-to-exceed-threshold-value-i/) | Easy |
 | [3162-find-the-number-of-good-pairs-i](https://github.com/PriyankaSankaranarayanan/WomenInTech/tree/main/3162-find-the-number-of-good-pairs-i/) | Easy |
 | [3190-find-minimum-operations-to-make-all-elements-divisible-by-three](https://github.com/PriyankaSankaranarayanan/WomenInTech/tree/main/3190-find-minimum-operations-to-make-all-elements-divisible-by-three/) | Easy |
+| [3264-final-array-state-after-k-multiplication-operations-i](https://github.com/PriyankaSankaranarayanan/WomenInTech/tree/main/3264-final-array-state-after-k-multiplication-operations-i/) | Easy |
 | [3285-find-indices-of-stable-mountains](https://github.com/PriyankaSankaranarayanan/WomenInTech/tree/main/3285-find-indices-of-stable-mountains/) | Easy |
 | [3300-minimum-element-after-replacement-with-digit-sum](https://github.com/PriyankaSankaranarayanan/WomenInTech/tree/main/3300-minimum-element-after-replacement-with-digit-sum/) | Easy |
 | [3467-transform-array-by-parity](https://github.com/PriyankaSankaranarayanan/WomenInTech/tree/main/3467-transform-array-by-parity/) | Easy |
@@ -52,6 +53,7 @@ A repository where updates of my leetcode solutions are given
 | [1512-number-of-good-pairs](https://github.com/PriyankaSankaranarayanan/WomenInTech/tree/main/1512-number-of-good-pairs/) | Easy |
 | [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/PriyankaSankaranarayanan/WomenInTech/tree/main/2535-difference-between-element-sum-and-digit-sum-of-an-array/) | Easy |
 | [3190-find-minimum-operations-to-make-all-elements-divisible-by-three](https://github.com/PriyankaSankaranarayanan/WomenInTech/tree/main/3190-find-minimum-operations-to-make-all-elements-divisible-by-three/) | Easy |
+| [3264-final-array-state-after-k-multiplication-operations-i](https://github.com/PriyankaSankaranarayanan/WomenInTech/tree/main/3264-final-array-state-after-k-multiplication-operations-i/) | Easy |
 | [3300-minimum-element-after-replacement-with-digit-sum](https://github.com/PriyankaSankaranarayanan/WomenInTech/tree/main/3300-minimum-element-after-replacement-with-digit-sum/) | Easy |
 | [3512-minimum-operations-to-make-array-sum-divisible-by-k](https://github.com/PriyankaSankaranarayanan/WomenInTech/tree/main/3512-minimum-operations-to-make-array-sum-divisible-by-k/) | Easy |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/PriyankaSankaranarayanan/WomenInTech/tree/main/3736-minimum-moves-to-equal-array-elements-iii/) | Easy |
@@ -62,6 +64,7 @@ A repository where updates of my leetcode solutions are given
 | [1929-concatenation-of-array](https://github.com/PriyankaSankaranarayanan/WomenInTech/tree/main/1929-concatenation-of-array/) | Easy |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/PriyankaSankaranarayanan/WomenInTech/tree/main/2011-final-value-of-variable-after-performing-operations/) | Easy |
 | [2974-minimum-number-game](https://github.com/PriyankaSankaranarayanan/WomenInTech/tree/main/2974-minimum-number-game/) | Easy |
+| [3264-final-array-state-after-k-multiplication-operations-i](https://github.com/PriyankaSankaranarayanan/WomenInTech/tree/main/3264-final-array-state-after-k-multiplication-operations-i/) | Easy |
 | [3701-compute-alternating-sum](https://github.com/PriyankaSankaranarayanan/WomenInTech/tree/main/3701-compute-alternating-sum/) | Easy |
 | [3925-concatenate-array-with-reverse](https://github.com/PriyankaSankaranarayanan/WomenInTech/tree/main/3925-concatenate-array-with-reverse/) | Easy |
 ## Hash Table
@@ -116,4 +119,5 @@ A repository where updates of my leetcode solutions are given
 | ------- | ------- |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/PriyankaSankaranarayanan/WomenInTech/tree/main/1464-maximum-product-of-two-elements-in-an-array/) | Easy |
 | [2974-minimum-number-game](https://github.com/PriyankaSankaranarayanan/WomenInTech/tree/main/2974-minimum-number-game/) | Easy |
+| [3264-final-array-state-after-k-multiplication-operations-i](https://github.com/PriyankaSankaranarayanan/WomenInTech/tree/main/3264-final-array-state-after-k-multiplication-operations-i/) | Easy |
 <!---LeetCode Topics End-->

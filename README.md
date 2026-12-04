@@ -33,6 +33,7 @@ A repository where updates of my leetcode solutions are given
 | [3300-minimum-element-after-replacement-with-digit-sum](https://github.com/PriyankaSankaranarayanan/WomenInTech/tree/main/3300-minimum-element-after-replacement-with-digit-sum/) | Easy |
 | [3467-transform-array-by-parity](https://github.com/PriyankaSankaranarayanan/WomenInTech/tree/main/3467-transform-array-by-parity/) | Easy |
 | [3512-minimum-operations-to-make-array-sum-divisible-by-k](https://github.com/PriyankaSankaranarayanan/WomenInTech/tree/main/3512-minimum-operations-to-make-array-sum-divisible-by-k/) | Easy |
+| [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/PriyankaSankaranarayanan/WomenInTech/tree/main/3550-smallest-index-with-digit-sum-equal-to-index/) | Easy |
 | [3668-restore-finishing-order](https://github.com/PriyankaSankaranarayanan/WomenInTech/tree/main/3668-restore-finishing-order/) | Easy |
 | [3701-compute-alternating-sum](https://github.com/PriyankaSankaranarayanan/WomenInTech/tree/main/3701-compute-alternating-sum/) | Easy |
 | [3731-find-missing-elements](https://github.com/PriyankaSankaranarayanan/WomenInTech/tree/main/3731-find-missing-elements/) | Easy |
@@ -58,6 +59,7 @@ A repository where updates of my leetcode solutions are given
 | [3264-final-array-state-after-k-multiplication-operations-i](https://github.com/PriyankaSankaranarayanan/WomenInTech/tree/main/3264-final-array-state-after-k-multiplication-operations-i/) | Easy |
 | [3300-minimum-element-after-replacement-with-digit-sum](https://github.com/PriyankaSankaranarayanan/WomenInTech/tree/main/3300-minimum-element-after-replacement-with-digit-sum/) | Easy |
 | [3512-minimum-operations-to-make-array-sum-divisible-by-k](https://github.com/PriyankaSankaranarayanan/WomenInTech/tree/main/3512-minimum-operations-to-make-array-sum-divisible-by-k/) | Easy |
+| [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/PriyankaSankaranarayanan/WomenInTech/tree/main/3550-smallest-index-with-digit-sum-equal-to-index/) | Easy |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/PriyankaSankaranarayanan/WomenInTech/tree/main/3736-minimum-moves-to-equal-array-elements-iii/) | Easy |
 ## Simulation
 | Problem Name | Difficulty |

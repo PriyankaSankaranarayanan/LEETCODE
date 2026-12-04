@@ -7,6 +7,7 @@ A repository where updates of my leetcode solutions are given
 | ------- | ------- |
 | [0014-longest-common-prefix](https://github.com/PriyankaSankaranarayanan/WomenInTech/tree/main/0014-longest-common-prefix/) | Easy |
 | [0066-plus-one](https://github.com/PriyankaSankaranarayanan/WomenInTech/tree/main/0066-plus-one/) | Easy |
+| [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/PriyankaSankaranarayanan/WomenInTech/tree/main/1351-count-negative-numbers-in-a-sorted-matrix/) | Easy |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/PriyankaSankaranarayanan/WomenInTech/tree/main/1365-how-many-numbers-are-smaller-than-the-current-number/) | Easy |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/PriyankaSankaranarayanan/WomenInTech/tree/main/1464-maximum-product-of-two-elements-in-an-array/) | Easy |
 | [1470-shuffle-the-array](https://github.com/PriyankaSankaranarayanan/WomenInTech/tree/main/1470-shuffle-the-array/) | Easy |
@@ -99,6 +100,7 @@ A repository where updates of my leetcode solutions are given
 ## Matrix
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/PriyankaSankaranarayanan/WomenInTech/tree/main/1351-count-negative-numbers-in-a-sorted-matrix/) | Easy |
 | [1672-richest-customer-wealth](https://github.com/PriyankaSankaranarayanan/WomenInTech/tree/main/1672-richest-customer-wealth/) | Easy |
 ## Sorting
 | Problem Name | Difficulty |
@@ -136,4 +138,8 @@ A repository where updates of my leetcode solutions are given
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/PriyankaSankaranarayanan/WomenInTech/tree/main/1475-final-prices-with-a-special-discount-in-a-shop/) | Easy |
+## Binary Search
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/PriyankaSankaranarayanan/WomenInTech/tree/main/1351-count-negative-numbers-in-a-sorted-matrix/) | Easy |
 <!---LeetCode Topics End-->

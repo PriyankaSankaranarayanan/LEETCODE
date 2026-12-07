@@ -28,6 +28,7 @@ A repository where updates of my leetcode solutions are given
 | [2574-left-and-right-sum-differences](https://github.com/PriyankaSankaranarayanan/WomenInTech/tree/main/2574-left-and-right-sum-differences/) | Easy |
 | [2778-sum-of-squares-of-special-elements](https://github.com/PriyankaSankaranarayanan/WomenInTech/tree/main/2778-sum-of-squares-of-special-elements/) | Easy |
 | [2798-number-of-employees-who-met-the-target](https://github.com/PriyankaSankaranarayanan/WomenInTech/tree/main/2798-number-of-employees-who-met-the-target/) | Easy |
+| [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/PriyankaSankaranarayanan/WomenInTech/tree/main/2824-count-pairs-whose-sum-is-less-than-target/) | Easy |
 | [2974-minimum-number-game](https://github.com/PriyankaSankaranarayanan/WomenInTech/tree/main/2974-minimum-number-game/) | Easy |
 | [3065-minimum-operations-to-exceed-threshold-value-i](https://github.com/PriyankaSankaranarayanan/WomenInTech/tree/main/3065-minimum-operations-to-exceed-threshold-value-i/) | Easy |
 | [3162-find-the-number-of-good-pairs-i](https://github.com/PriyankaSankaranarayanan/WomenInTech/tree/main/3162-find-the-number-of-good-pairs-i/) | Easy |
@@ -111,6 +112,7 @@ A repository where updates of my leetcode solutions are given
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/PriyankaSankaranarayanan/WomenInTech/tree/main/1365-how-many-numbers-are-smaller-than-the-current-number/) | Easy |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/PriyankaSankaranarayanan/WomenInTech/tree/main/1464-maximum-product-of-two-elements-in-an-array/) | Easy |
 | [2418-sort-the-people](https://github.com/PriyankaSankaranarayanan/WomenInTech/tree/main/2418-sort-the-people/) | Easy |
+| [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/PriyankaSankaranarayanan/WomenInTech/tree/main/2824-count-pairs-whose-sum-is-less-than-target/) | Easy |
 | [2974-minimum-number-game](https://github.com/PriyankaSankaranarayanan/WomenInTech/tree/main/2974-minimum-number-game/) | Easy |
 | [3467-transform-array-by-parity](https://github.com/PriyankaSankaranarayanan/WomenInTech/tree/main/3467-transform-array-by-parity/) | Easy |
 | [3731-find-missing-elements](https://github.com/PriyankaSankaranarayanan/WomenInTech/tree/main/3731-find-missing-elements/) | Easy |
@@ -127,6 +129,7 @@ A repository where updates of my leetcode solutions are given
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2367-number-of-arithmetic-triplets](https://github.com/PriyankaSankaranarayanan/WomenInTech/tree/main/2367-number-of-arithmetic-triplets/) | Easy |
+| [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/PriyankaSankaranarayanan/WomenInTech/tree/main/2824-count-pairs-whose-sum-is-less-than-target/) | Easy |
 ## Heap (Priority Queue)
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -146,4 +149,5 @@ A repository where updates of my leetcode solutions are given
 | ------- | ------- |
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/PriyankaSankaranarayanan/WomenInTech/tree/main/1351-count-negative-numbers-in-a-sorted-matrix/) | Easy |
 | [2529-maximum-count-of-positive-integer-and-negative-integer](https://github.com/PriyankaSankaranarayanan/WomenInTech/tree/main/2529-maximum-count-of-positive-integer-and-negative-integer/) | Easy |
+| [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/PriyankaSankaranarayanan/WomenInTech/tree/main/2824-count-pairs-whose-sum-is-less-than-target/) | Easy |
 <!---LeetCode Topics End-->

@@ -22,6 +22,7 @@ A repository where updates of my leetcode solutions are given
 | [1929-concatenation-of-array](https://github.com/PriyankaSankaranarayanan/WomenInTech/tree/main/1929-concatenation-of-array/) | Easy |
 | [2006-count-number-of-pairs-with-absolute-difference-k](https://github.com/PriyankaSankaranarayanan/WomenInTech/tree/main/2006-count-number-of-pairs-with-absolute-difference-k/) | Easy |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/PriyankaSankaranarayanan/WomenInTech/tree/main/2011-final-value-of-variable-after-performing-operations/) | Easy |
+| [2185-counting-words-with-a-given-prefix](https://github.com/PriyankaSankaranarayanan/WomenInTech/tree/main/2185-counting-words-with-a-given-prefix/) | Easy |
 | [2367-number-of-arithmetic-triplets](https://github.com/PriyankaSankaranarayanan/WomenInTech/tree/main/2367-number-of-arithmetic-triplets/) | Easy |
 | [2418-sort-the-people](https://github.com/PriyankaSankaranarayanan/WomenInTech/tree/main/2418-sort-the-people/) | Easy |
 | [2529-maximum-count-of-positive-integer-and-negative-integer](https://github.com/PriyankaSankaranarayanan/WomenInTech/tree/main/2529-maximum-count-of-positive-integer-and-negative-integer/) | Easy |
@@ -52,6 +53,7 @@ A repository where updates of my leetcode solutions are given
 | [0014-longest-common-prefix](https://github.com/PriyankaSankaranarayanan/WomenInTech/tree/main/0014-longest-common-prefix/) | Easy |
 | [1816-truncate-sentence](https://github.com/PriyankaSankaranarayanan/WomenInTech/tree/main/1816-truncate-sentence/) | Easy |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/PriyankaSankaranarayanan/WomenInTech/tree/main/2011-final-value-of-variable-after-performing-operations/) | Easy |
+| [2185-counting-words-with-a-given-prefix](https://github.com/PriyankaSankaranarayanan/WomenInTech/tree/main/2185-counting-words-with-a-given-prefix/) | Easy |
 | [2418-sort-the-people](https://github.com/PriyankaSankaranarayanan/WomenInTech/tree/main/2418-sort-the-people/) | Easy |
 ## Trie
 | Problem Name | Difficulty |
@@ -152,4 +154,8 @@ A repository where updates of my leetcode solutions are given
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/PriyankaSankaranarayanan/WomenInTech/tree/main/1351-count-negative-numbers-in-a-sorted-matrix/) | Easy |
 | [2529-maximum-count-of-positive-integer-and-negative-integer](https://github.com/PriyankaSankaranarayanan/WomenInTech/tree/main/2529-maximum-count-of-positive-integer-and-negative-integer/) | Easy |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/PriyankaSankaranarayanan/WomenInTech/tree/main/2824-count-pairs-whose-sum-is-less-than-target/) | Easy |
+## String Matching
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2185-counting-words-with-a-given-prefix](https://github.com/PriyankaSankaranarayanan/WomenInTech/tree/main/2185-counting-words-with-a-given-prefix/) | Easy |
 <!---LeetCode Topics End-->

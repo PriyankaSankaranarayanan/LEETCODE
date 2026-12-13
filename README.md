@@ -31,6 +31,7 @@ A repository where updates of my leetcode solutions are given
 | [2778-sum-of-squares-of-special-elements](https://github.com/PriyankaSankaranarayanan/WomenInTech/tree/main/2778-sum-of-squares-of-special-elements/) | Easy |
 | [2798-number-of-employees-who-met-the-target](https://github.com/PriyankaSankaranarayanan/WomenInTech/tree/main/2798-number-of-employees-who-met-the-target/) | Easy |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/PriyankaSankaranarayanan/WomenInTech/tree/main/2824-count-pairs-whose-sum-is-less-than-target/) | Easy |
+| [2942-find-words-containing-character](https://github.com/PriyankaSankaranarayanan/WomenInTech/tree/main/2942-find-words-containing-character/) | Easy |
 | [2974-minimum-number-game](https://github.com/PriyankaSankaranarayanan/WomenInTech/tree/main/2974-minimum-number-game/) | Easy |
 | [3065-minimum-operations-to-exceed-threshold-value-i](https://github.com/PriyankaSankaranarayanan/WomenInTech/tree/main/3065-minimum-operations-to-exceed-threshold-value-i/) | Easy |
 | [3162-find-the-number-of-good-pairs-i](https://github.com/PriyankaSankaranarayanan/WomenInTech/tree/main/3162-find-the-number-of-good-pairs-i/) | Easy |
@@ -55,6 +56,7 @@ A repository where updates of my leetcode solutions are given
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/PriyankaSankaranarayanan/WomenInTech/tree/main/2011-final-value-of-variable-after-performing-operations/) | Easy |
 | [2185-counting-words-with-a-given-prefix](https://github.com/PriyankaSankaranarayanan/WomenInTech/tree/main/2185-counting-words-with-a-given-prefix/) | Easy |
 | [2418-sort-the-people](https://github.com/PriyankaSankaranarayanan/WomenInTech/tree/main/2418-sort-the-people/) | Easy |
+| [2942-find-words-containing-character](https://github.com/PriyankaSankaranarayanan/WomenInTech/tree/main/2942-find-words-containing-character/) | Easy |
 ## Trie
 | Problem Name | Difficulty |
 | ------- | ------- |

@@ -75,6 +75,7 @@ A repository where updates of my leetcode solutions are given
 | [3512-minimum-operations-to-make-array-sum-divisible-by-k](https://github.com/PriyankaSankaranarayanan/WomenInTech/tree/main/3512-minimum-operations-to-make-array-sum-divisible-by-k/) | Easy |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/PriyankaSankaranarayanan/WomenInTech/tree/main/3550-smallest-index-with-digit-sum-equal-to-index/) | Easy |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/PriyankaSankaranarayanan/WomenInTech/tree/main/3736-minimum-moves-to-equal-array-elements-iii/) | Easy |
+| [3783-mirror-distance-of-an-integer](https://github.com/PriyankaSankaranarayanan/WomenInTech/tree/main/3783-mirror-distance-of-an-integer/) | Easy |
 ## Simulation
 | Problem Name | Difficulty |
 | ------- | ------- |

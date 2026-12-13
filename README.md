@@ -68,6 +68,7 @@ A repository where updates of my leetcode solutions are given
 | ------- | ------- |
 | [0066-plus-one](https://github.com/PriyankaSankaranarayanan/WomenInTech/tree/main/0066-plus-one/) | Easy |
 | [1512-number-of-good-pairs](https://github.com/PriyankaSankaranarayanan/WomenInTech/tree/main/1512-number-of-good-pairs/) | Easy |
+| [2235-add-two-integers](https://github.com/PriyankaSankaranarayanan/WomenInTech/tree/main/2235-add-two-integers/) | Easy |
 | [2469-convert-the-temperature](https://github.com/PriyankaSankaranarayanan/WomenInTech/tree/main/2469-convert-the-temperature/) | Easy |
 | [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/PriyankaSankaranarayanan/WomenInTech/tree/main/2535-difference-between-element-sum-and-digit-sum-of-an-array/) | Easy |
 | [3190-find-minimum-operations-to-make-all-elements-divisible-by-three](https://github.com/PriyankaSankaranarayanan/WomenInTech/tree/main/3190-find-minimum-operations-to-make-all-elements-divisible-by-three/) | Easy |

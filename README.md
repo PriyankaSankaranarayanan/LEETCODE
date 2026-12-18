@@ -20,6 +20,7 @@ A repository where updates of my leetcode solutions are given
 | [1816-truncate-sentence](https://github.com/PriyankaSankaranarayanan/WomenInTech/tree/main/1816-truncate-sentence/) | Easy |
 | [1920-build-array-from-permutation](https://github.com/PriyankaSankaranarayanan/WomenInTech/tree/main/1920-build-array-from-permutation/) | Easy |
 | [1929-concatenation-of-array](https://github.com/PriyankaSankaranarayanan/WomenInTech/tree/main/1929-concatenation-of-array/) | Easy |
+| [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/PriyankaSankaranarayanan/WomenInTech/tree/main/1967-number-of-strings-that-appear-as-substrings-in-word/) | Easy |
 | [2006-count-number-of-pairs-with-absolute-difference-k](https://github.com/PriyankaSankaranarayanan/WomenInTech/tree/main/2006-count-number-of-pairs-with-absolute-difference-k/) | Easy |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/PriyankaSankaranarayanan/WomenInTech/tree/main/2011-final-value-of-variable-after-performing-operations/) | Easy |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/PriyankaSankaranarayanan/WomenInTech/tree/main/2114-maximum-number-of-words-found-in-sentences/) | Easy |
@@ -54,6 +55,7 @@ A repository where updates of my leetcode solutions are given
 | ------- | ------- |
 | [0014-longest-common-prefix](https://github.com/PriyankaSankaranarayanan/WomenInTech/tree/main/0014-longest-common-prefix/) | Easy |
 | [1816-truncate-sentence](https://github.com/PriyankaSankaranarayanan/WomenInTech/tree/main/1816-truncate-sentence/) | Easy |
+| [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/PriyankaSankaranarayanan/WomenInTech/tree/main/1967-number-of-strings-that-appear-as-substrings-in-word/) | Easy |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/PriyankaSankaranarayanan/WomenInTech/tree/main/2011-final-value-of-variable-after-performing-operations/) | Easy |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/PriyankaSankaranarayanan/WomenInTech/tree/main/2114-maximum-number-of-words-found-in-sentences/) | Easy |
 | [2185-counting-words-with-a-given-prefix](https://github.com/PriyankaSankaranarayanan/WomenInTech/tree/main/2185-counting-words-with-a-given-prefix/) | Easy |

@@ -15,6 +15,7 @@ A repository where updates of my leetcode solutions are given
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/PriyankaSankaranarayanan/WomenInTech/tree/main/1475-final-prices-with-a-special-discount-in-a-shop/) | Easy |
 | [1480-running-sum-of-1d-array](https://github.com/PriyankaSankaranarayanan/WomenInTech/tree/main/1480-running-sum-of-1d-array/) | Easy |
 | [1512-number-of-good-pairs](https://github.com/PriyankaSankaranarayanan/WomenInTech/tree/main/1512-number-of-good-pairs/) | Easy |
+| [1534-count-good-triplets](https://github.com/PriyankaSankaranarayanan/WomenInTech/tree/main/1534-count-good-triplets/) | Easy |
 | [1672-richest-customer-wealth](https://github.com/PriyankaSankaranarayanan/WomenInTech/tree/main/1672-richest-customer-wealth/) | Easy |
 | [1732-find-the-highest-altitude](https://github.com/PriyankaSankaranarayanan/WomenInTech/tree/main/1732-find-the-highest-altitude/) | Easy |
 | [1816-truncate-sentence](https://github.com/PriyankaSankaranarayanan/WomenInTech/tree/main/1816-truncate-sentence/) | Easy |
@@ -137,6 +138,7 @@ A repository where updates of my leetcode solutions are given
 ## Enumeration
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1534-count-good-triplets](https://github.com/PriyankaSankaranarayanan/WomenInTech/tree/main/1534-count-good-triplets/) | Easy |
 | [2367-number-of-arithmetic-triplets](https://github.com/PriyankaSankaranarayanan/WomenInTech/tree/main/2367-number-of-arithmetic-triplets/) | Easy |
 | [2778-sum-of-squares-of-special-elements](https://github.com/PriyankaSankaranarayanan/WomenInTech/tree/main/2778-sum-of-squares-of-special-elements/) | Easy |
 ## Two Pointers
